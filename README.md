@@ -264,7 +264,4 @@ The system uses SQLite for persistence:
 - FastAPI for REST API
 - Async/await for concurrent execution
 - Type hints throughout for better code clarity
-
-## License
-
-This project is part of an AI Engineering Internship assignment.
+  
